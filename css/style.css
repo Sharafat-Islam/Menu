@@ -1,0 +1,116 @@
+/* All Common CSS Start */
+* {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul,
+ol {
+    list-style-type: none;
+}
+
+.container {
+    width: 1210px;
+    margin: 0 auto;
+}
+
+/* All Common CSS End */
+/* Header Part Start */
+#headerPart {
+    background-color: #F9F9FC;
+    padding: 20px, 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu ul {
+    display: flex;
+    font-family: "Poppins", sans-serif;
+}
+
+.menu ul li a {
+    padding: 0 25px;
+    line-height: 70px;
+    font-weight: 400;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: rgb(0, 0, 0);
+}
+
+.button a {
+    padding: 10px 20px;
+    background-color: #5E3BEE;
+    border-radius: 50px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: rgb(255, 255, 255);
+}
+
+.button i {
+    margin: 10px;
+}
+
+/* Header Part End */
+/* Banner Part Start */
+#bannerPart {
+    padding-top: 10px;
+    padding-bottom: 60px;
+    font-family: "Poppins", sans-serif;
+}
+
+.bannerFlex {
+    display: flex;
+    justify-content: space-between;
+}
+
+.bannerLeft {
+    width: 50%;
+}
+.bannerLeft h4 {
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #5E3BEE;
+}
+.bannerLeft h1 {
+    font-size: 60px;
+    font-weight: 700;
+    color: #333333;
+    line-height: 78px;
+}
+.bannerLeft a {
+    justify-content: space-between;
+}
+.bannerRight {
+    width: 50%;
+}
+
+.bannerRight img {
+    width: 100%;
+}
+
+/* Banner Part End */
+
+
+/* Header Part Start */
+/* Header Part End */
+
+
+/* Header Part Start */
+/* Header Part End */
+
+
+/* Header Part Start */
+/* Header Part End */
